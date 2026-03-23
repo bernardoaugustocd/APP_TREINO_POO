@@ -1,2 +1,2 @@
 # APP_TREINO_POO
-Aplicativo feio para o treino de Programação Orientada a Objetos-(POO)
+Aplicativo feito para o treino de Programação Orientada a Objetos-(POO)
